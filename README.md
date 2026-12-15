@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ye 👋
 
-<!--
-**hyhappy99/hyhappy99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SRE / DevOps engineer based in Hefei, China. I keep production systems observable, automated, and boring — in the best sense.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Observability**: Prometheus / Grafana, alert-noise reduction, SLO thinking
+- **Automation**: Shell & Python tooling, CI/CD pipelines, GitOps workflows
+- **Platform**: Linux, Docker, Kubernetes operations and troubleshooting
+- **AI-assisted ops**: building agent workflows (Claude Code / Codex / local agent orchestration) for runbooks, course notes, and daily automation
+
+## Currently
+
+- 🔭 Deepening Kubernetes production troubleshooting and observability practice
+- 🌱 Learning in public: SRE notes in [learnsre](https://github.com/hyhappy99/learnsre)
+- 🤖 Experimenting with multi-agent local workflows for personal productivity
+
+## Stack
+
+Linux · Shell · Python · Docker · Kubernetes · Prometheus · Grafana · Jenkins · Ansible · Git
+
+## Find me
+
+- Blog: https://hyhappy99.github.io
