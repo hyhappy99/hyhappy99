@@ -1,24 +1,25 @@
-# Hi, I'm Ye 👋
+# 叶哥 Yege
 
-SRE / DevOps engineer based in Hefei, China. I keep production systems observable, automated, and boring — in the best sense.
+**Senior SRE · 15 年运维 · 合肥**
 
-## What I do
+只做自己真跑过的：AI 工具实测、AI 基建、成本账与踩坑记录。不搬运，不云评测。
 
-- **Observability**: Prometheus / Grafana, alert-noise reduction, SLO thinking
-- **Automation**: Shell & Python tooling, CI/CD pipelines, GitOps workflows
-- **Platform**: Linux, Docker, Kubernetes operations and troubleshooting
-- **AI-assisted ops**: building agent workflows (Claude Code / Codex / local agent orchestration) for runbooks, course notes, and daily automation
+## 当前主线
 
-## Currently
+- **AI 基建与 LLM 推理服务运维**：推理服务部署、可观测、成本核算
+- **AI 辅助运维工作流**：本地多智能体编排跑日常自动化（巡检、整理、投递），全流程留痕可审计
+- **公开证明项目**：用真实产出代替简历形容词
 
-- 🔭 Deepening Kubernetes production troubleshooting and observability practice
-- 🌱 Learning in public: SRE notes in [learnsre](https://github.com/hyhappy99/learnsre)
-- 🤖 Experimenting with multi-agent local workflows for personal productivity
+## 代表项目
 
-## Stack
+**[bilingual-subtitle-player](https://github.com/hyhappy99/bilingual-subtitle-player)**
+本地视频双语字幕播放器：单个 Go 二进制、零依赖，为课程学习场景而做。
 
-Linux · Shell · Python · Docker · Kubernetes · Prometheus · Grafana · Jenkins · Ansible · Git
+## 核心栈
 
-## Find me
+Linux · Kubernetes · Docker · Prometheus · Grafana · Shell · Python · CI/CD · Ansible
 
-- Blog: https://hyhappy99.github.io
+## 找我
+
+- X：[@YegeVoyage](https://x.com/YegeVoyage) —— 实测内容首发在这里
+- GitHub：就是本页
